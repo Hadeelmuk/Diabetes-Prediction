@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data and model artifacts
+preprocessed_data/
+figures/
+kt_tuner/
+*.h5
+*.hdf5
+*.npz
+*.ckpt
+
+# IDEs and OS
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+htmlcov/
+.coverage
+
+# Others
+*.sqlite3
