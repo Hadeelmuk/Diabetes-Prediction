@@ -30,6 +30,3 @@ This repository contains code and data preprocessing for a diabetes prediction p
      git push -u origin main
      ```
 
-Replace `<USERNAME>` and `<REPO_NAME>` with your GitHub username and desired repository name.
-
-If you want, I can attempt to create the remote and push for you using the `gh` CLI (if installed) or you can paste a remote URL and I'll add & push it.
